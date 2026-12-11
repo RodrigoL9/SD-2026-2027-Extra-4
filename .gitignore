@@ -1,1 +1,16 @@
 .clawdea/REPO_STATE.md
+
+target/
+*.jar
+*.class
+token.txt
+guild.txt
+master.key
+catalogo.txt
+manifesto_ver.txt
+desafios.txt
+replicas.txt
+registos.log
+eventos-*.txt
+selados/
+dados-*/
